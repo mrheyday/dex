@@ -1,0 +1,25 @@
+# Remix compiler artifacts
+**/artifacts/
+**/artifacts/**
+
+# Remix plugin state folders
+deps/
+states/
+
+# Debug info
+*.dbg.json
+*.tsbuildinfo
+
+# Optional
+.env
+.env.local
+
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Forge/Cast
+*.gas-snapshot
+.gas-snapshot
